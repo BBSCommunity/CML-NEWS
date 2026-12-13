@@ -1,0 +1,16 @@
+{
+  "addons": [
+    {
+      "id": "bbs-aaaddon",
+      "summary": "Compatibilidad con partículas de AAA Particles para usarlas como formas dentro de BBS CML EDITION."
+    },
+    {
+      "id": "bbs-photon-addon",
+      "summary": "Integración entre BBS CML EDITION y Photon Editor para efectos de partículas avanzados."
+    },
+    {
+      "id": "irlcal",
+      "summary": "Motor gráfico de iluminación creado específicamente para animación."
+    }
+  ]
+}

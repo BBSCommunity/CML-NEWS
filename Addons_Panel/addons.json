@@ -1,0 +1,100 @@
+{
+  "addons": [
+    {
+      "id": "bbs-aaaddon",
+      "aliases": [
+        "bbs_aaaddon",
+        "bbs_aaa",
+        "aaaddon",
+        "bbsaaaddon"
+      ],
+      "name": "BBS AAAddon",
+      "authors": [
+        "ElGatoPro300"
+      ],
+      "summary": "AAA particle compatibility for use as forms in BBS CML EDITION.",
+      "category": "particles",
+      "icon": "",
+      "banner": "",
+      "color": "#FF8C00",
+      "featured": true,
+      "downloads": [
+        {
+          "platform": "modrinth",
+          "url": "https://modrinth.com/mod/bbs-aaaddon"
+        },
+        {
+          "platform": "discord",
+          "url": "https://discord.gg/MAHVQBSce6"
+        }
+      ]
+    },
+    {
+      "id": "bbs-photon-addon",
+      "aliases": [
+        "bbs_photon_addon",
+        "bbs_photon",
+        "bbsphoton",
+        "photon_addon"
+      ],
+      "name": "BBS Photon Addon",
+      "authors": [
+        "ElGatoPro300"
+      ],
+      "summary": "Integration between BBS CML EDITION and Photon Editor.",
+      "category": "particles",
+      "icon": "",
+      "banner": "",
+      "color": "#9932CC",
+      "featured": true,
+      "downloads": [
+        {
+          "platform": "modrinth",
+          "url": "https://modrinth.com/mod/bbs-photon-addon"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/ElGatoPro300/bbs-photon-addon"
+        },
+        {
+          "platform": "discord",
+          "url": "https://discord.gg/MAHVQBSce6"
+        }
+      ]
+    },
+    {
+      "id": "irlcal",
+      "aliases": [
+        "irl-cal",
+        "irlcal_editor",
+        "irlite",
+        "irl-core"
+      ],
+      "name": "IRL CAL",
+      "authors": [
+        "ElGatoPro300",
+        "Qualet"
+      ],
+      "summary": "A lighting graphics engine created specifically for animation.",
+      "category": "lighting",
+      "icon": "",
+      "banner": "",
+      "color": "#00C49A",
+      "featured": true,
+      "downloads": [
+        {
+          "platform": "modrinth",
+          "url": "https://modrinth.com/mod/irl-cal"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/ElGatoPro300/IRL-CAL-Editor"
+        },
+        {
+          "platform": "discord",
+          "url": "https://discord.gg/MAHVQBSce6"
+        }
+      ]
+    }
+  ]
+}
