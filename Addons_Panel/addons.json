@@ -10,11 +10,12 @@
       ],
       "name": "BBS AAAddon",
       "authors": [
+        "Diobede",
         "ElGatoPro300"
       ],
       "summary": "AAA particle compatibility for use as forms in BBS CML EDITION.",
       "category": "particles",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/BBSCommunity/CML-NEWS/main/images/addons/bbs-aaaddon.png",
       "banner": "",
       "color": "#FF8C00",
       "featured": true,
@@ -22,6 +23,10 @@
         {
           "platform": "modrinth",
           "url": "https://modrinth.com/mod/bbs-aaaddon"
+        },
+        {
+          "platform": "curseforge",
+          "url": "https://www.curseforge.com/minecraft/mc-mods/bbs-aaaddon"
         },
         {
           "platform": "discord",
@@ -43,7 +48,7 @@
       ],
       "summary": "Integration between BBS CML EDITION and Photon Editor.",
       "category": "particles",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/BBSCommunity/CML-NEWS/main/images/addons/bbs-photon-addon.png",
       "banner": "",
       "color": "#9932CC",
       "featured": true,
@@ -51,6 +56,10 @@
         {
           "platform": "modrinth",
           "url": "https://modrinth.com/mod/bbs-photon-addon"
+        },
+        {
+          "platform": "curseforge",
+          "url": "https://www.curseforge.com/minecraft/mc-mods/bbs-photon-addon"
         },
         {
           "platform": "github",
@@ -77,7 +86,7 @@
       ],
       "summary": "A lighting graphics engine created specifically for animation.",
       "category": "lighting",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/BBSCommunity/CML-NEWS/main/images/addons/irl-cal.png",
       "banner": "",
       "color": "#00C49A",
       "featured": true,
@@ -85,6 +94,10 @@
         {
           "platform": "modrinth",
           "url": "https://modrinth.com/mod/irl-cal"
+        },
+        {
+          "platform": "curseforge",
+          "url": "https://www.curseforge.com/minecraft/mc-mods/irl-cal-editor"
         },
         {
           "platform": "github",
