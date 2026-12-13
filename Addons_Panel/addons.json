@@ -19,6 +19,28 @@
       "banner": "",
       "color": "#FF8C00",
       "featured": true,
+      "bbs": "3.0",
+      "compatibility": [
+        {
+          "minecraft": [
+            "1.20.1"
+          ],
+          "loaders": [
+            "fabric",
+            "forge"
+          ]
+        },
+        {
+          "minecraft": [
+            "1.21.1",
+            "26.1.2"
+          ],
+          "loaders": [
+            "fabric",
+            "neoforge"
+          ]
+        }
+      ],
       "downloads": [
         {
           "platform": "modrinth",
@@ -52,6 +74,18 @@
       "banner": "",
       "color": "#9932CC",
       "featured": true,
+      "bbs": "3.0",
+      "compatibility": [
+        {
+          "minecraft": [
+            "1.21.1",
+            "26.1.2"
+          ],
+          "loaders": [
+            "neoforge"
+          ]
+        }
+      ],
       "downloads": [
         {
           "platform": "modrinth",
@@ -90,6 +124,34 @@
       "banner": "",
       "color": "#00C49A",
       "featured": true,
+      "bbs": "3.0",
+      "compatibility": [
+        {
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loaders": [
+            "fabric",
+            "neoforge"
+          ]
+        },
+        {
+          "minecraft": [
+            "1.20.1",
+            "1.20.4",
+            "1.21.4",
+            "1.21.11",
+            "26.1",
+            "26.1.1",
+            "26.1.2",
+            "26.2",
+            "26.3"
+          ],
+          "loaders": [
+            "fabric"
+          ]
+        }
+      ],
       "downloads": [
         {
           "platform": "modrinth",
