@@ -1,11 +1,12 @@
 {
-  "id": "release-2.2",
+  "id": "release-3.0-teaser",
+  "date": "2026-12-18",
   "enabled": true,
-  "title": "Version 2.2 (Together) is now available!!",
-  "body": "Version 2.2 (Together) is here as the grand finale of BBS CML 2.x! Featuring a nostalgic space welcome experience, VideoForm support, multi-instance storage, and massive optimizations before CML 3.0!",
-  "image": "https://raw.githubusercontent.com/BBSCommunity/CML-NEWS/main/images/news/2.2-UPDATE.png",
+  "title": "BBS CML 3.0 is coming on December 24th!",
+  "body": "The BBS CML 3.0 update and the open source code release arrive together on December 24th. Get ready for a new chapter—stay tuned in our community for launch day!",
+  "image": "https://raw.githubusercontent.com/BBSCommunity/CML-NEWS/main/images/news/3.0-UPDATE.jpg",
   "actionLabel": "Join the Discord Server!",
   "actionUrl": "https://discord.gg/MAHVQBSce6",
-  "showOpenNewsButton": false,
+  "showOpenNewsButton": true,
   "showActionButton": true
 }

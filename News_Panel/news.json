@@ -75,5 +75,16 @@
     "images": [
       "https://raw.githubusercontent.com/BBSCommunity/CML-NEWS/main/images/news/2.2-UPDATE.png"
     ]
+  },
+  {
+    "id": "release-3.0-teaser",
+    "date": "2026-12-18",
+    "title": "BBS CML 3.0 is coming on December 24th!",
+    "summary": "The 3.0 update and open source release are scheduled for December 24th.",
+    "body": "The BBS CML 3.0 update and the open source code release arrive together on December 24th. Get ready for a new chapter—stay tuned in our community for launch day!",
+    "tags": ["soon", "Release"],
+    "images": [
+      "https://raw.githubusercontent.com/BBSCommunity/CML-NEWS/main/images/news/3.0-UPDATE.jpg"
+    ]
   }
 ]
